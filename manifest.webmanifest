@@ -1,0 +1,16 @@
+{
+  "name": "Tako Sushi Kitchen Build Guide",
+  "short_name": "Tako Kitchen",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f1eb",
+  "theme_color": "#17232d",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
